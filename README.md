@@ -4,7 +4,7 @@ The CV Box is an internal application designed to centralize and manage CVs subm
 
 The system allows to:
 
-Create requests by team and role (seniority/range)
+Create requests by team and role (seniority/role)
 
 Receive CVs linked to those requests
 
